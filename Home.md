@@ -2,6 +2,8 @@
 
 基于 C# WinForms 的简谱编辑工具，支持主旋律编辑、和弦标识、歌词对齐、连音线，以及 JSON 保存、PDF/MIDI 导出与谱面播放。
 
+![简谱编辑器界面截图](Screen-Sample.png)
+
 **仓库**：[loootte/JianpuEditor](https://github.com/loootte/JianpuEditor)
 
 ## 文档导航
